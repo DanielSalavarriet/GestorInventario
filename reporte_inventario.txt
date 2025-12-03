@@ -1,0 +1,6 @@
+Reporte de Inventario
+
+Capacitor 100uF	Precio: $80	Cantidad: 100	Total: $8000
+Transistor BC548	Precio: $550	Cantidad: 500	Total: $275000
+
+Valor total del inventario: $283000
